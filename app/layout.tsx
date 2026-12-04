@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AI Lounge — Gen Academy",
-  description: "A tactile card-table experience for discovering the AI tools that fit how you actually work.",
+  title: "AI Matchmaker — Find the Tools That Fit",
+  description: "Choose between practical AI tools in real situations and discover the setup that fits how you work.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
